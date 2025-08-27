@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Leedcode/1 Arrays/Dynamic Programming.md",
+                "file": "Leedcode/2 Theory/Dynamic Programming.md",
                 "mode": "source",
                 "source": false
               },
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Leedcode/1 Arrays/Dynamic Programming.md",
+                "file": "Leedcode/2 Theory/Dynamic Programming.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,7 +113,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Leedcode/1 Arrays/Dynamic Programming.md",
+                "file": "Leedcode/2 Theory/Dynamic Programming.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -180,12 +180,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2c74f49c6fffbbb8",
+  "active": "66e32daac31d8d85",
   "lastOpenFiles": [
-    "Leedcode/1 Arrays/Dynamic Programming.md",
+    "Leedcode/2 Theory/Arrays",
+    "Leedcode/1 Practice",
+    "Leedcode/2 Theory/Dynamic Programming.md",
     "Untitled",
     "Welcome.md",
-    "Leedcode/1 Arrays",
+    "Leedcode/2 Theory",
     "Leedcode"
   ]
 }
